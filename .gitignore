@@ -1,0 +1,21 @@
+# Environments
+venv/
+env/
+.env
+
+# Cache
+__pycache__/
+*.pyc
+
+# Local Data Processing Folders (Crucial not to push these!)
+buckets/
+logs/
+
+# MinIO / Postgres runtime data (if any mounts exist)
+minio_data/
+pg_data/
+
+# Obsolete / Legacy Files (Based on our earlier discussion)
+fetch_tomtom_traffic.py
+src/
+plugins/
