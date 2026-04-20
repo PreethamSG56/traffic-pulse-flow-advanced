@@ -40,7 +40,7 @@ This project is optimized for ease-of-use on Windows environments.
 
 ### 2. Setup Environment
 ```bash
-git clone https://github.com/yourusername/traffic-flow-advanced.git
+git clone https://github.com/preethamsg56/traffic-flow-advanced.git
 cd traffic-flow-advanced
 
 # Create a virtual environment and install dependencies
